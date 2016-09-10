@@ -10,5 +10,3 @@ Teleporting takes power:
 * from beacon to beacon: both beacons should be charged enough;
 * from anywhere to beacon: both - your Personal Teleporter equipment and destination beacon - should be charged enough;
 * from anywhere to anywhere: your Personal Teleporter equipment should be charged enough to perform straight jump on that distance.
-
-HOW IT WORKS
