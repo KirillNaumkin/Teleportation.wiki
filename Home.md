@@ -10,3 +10,5 @@ Teleporting takes power:
 * from beacon to beacon: both beacons - sender and receiver - should be charged enough;
 * from anywhere to beacon: both - your Personal Teleporter equipment and destination beacon - should be charged enough;
 * from anywhere to anywhere: your Personal Teleporter equipment should be charged enough to perform straight jump on that distance.
+
+Mod is fully localizable and congigurable, with many descriptions in files and GUIs and tooltips in GUIs.
